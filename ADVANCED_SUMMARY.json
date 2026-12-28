@@ -1,0 +1,91 @@
+{
+  "available": true,
+  "rows": [
+    {
+      "label": "short pairs / shortest",
+      "wall_s": 7.38300000000001,
+      "p50_latency_s": 0.2265000000000157,
+      "p95_latency_s": 0.2739999999999725,
+      "success": 48,
+      "offered": 48,
+      "backend_calls_per_trial": 24.0
+    },
+    {
+      "label": "short pairs / adaptive",
+      "wall_s": 7.5779999999999745,
+      "p50_latency_s": 0.2185000000000059,
+      "p95_latency_s": 0.42950000000001864,
+      "success": 48,
+      "offered": 48,
+      "backend_calls_per_trial": 24.0
+    },
+    {
+      "label": "mixed saturated / shortest",
+      "wall_s": 8.92949999999999,
+      "p50_latency_s": 3.0855000000000246,
+      "p95_latency_s": 5.2260000000000275,
+      "success": 54,
+      "offered": 80,
+      "backend_calls_per_trial": 27.0
+    },
+    {
+      "label": "mixed saturated / adaptive",
+      "wall_s": 8.515999999999991,
+      "p50_latency_s": 3.367500000000007,
+      "p95_latency_s": 4.867499999999978,
+      "success": 54,
+      "offered": 80,
+      "backend_calls_per_trial": 27.0
+    },
+    {
+      "label": "Identical burst / coalescing off",
+      "wall_s": 3.406000000000006,
+      "p50_latency_s": 1.718999999999994,
+      "p95_latency_s": 3.406000000000006,
+      "success": 24,
+      "offered": 24,
+      "backend_calls_per_trial": 8
+    },
+    {
+      "label": "Identical burst / coalescing on",
+      "wall_s": 0.7350000000000136,
+      "p50_latency_s": 0.7350000000000136,
+      "p95_latency_s": 0.7350000000000136,
+      "success": 24,
+      "offered": 24,
+      "backend_calls_per_trial": 1
+    }
+  ],
+  "live": {
+    "status": "PASS",
+    "dedup_clients": 4,
+    "dedup_backend_calls": 1,
+    "dedup_exact_match": true,
+    "idle_exit_recovery": true,
+    "active_stream_fault": "Simulated only; previous real active-fault run interrupted by laptop restart.",
+    "automatic_restarts": 1,
+    "recovery_elapsed_s": 5.343999999999937,
+    "post_crash_request": "ok",
+    "stress": {
+      "offered_requests": 80,
+      "offered_rate_per_s": 4,
+      "wall_s": 22.156000000000063,
+      "statuses": {
+        "ok": 80
+      },
+      "successful_per_s": 3.610760064993671,
+      "successful_p95_http_s": 2.6399999999999864,
+      "max_sampled_vram_mib": 1322,
+      "max_sampled_queue": 4,
+      "post_load_request": "ok",
+      "note": "Actual loopback HTTP, fixed arrivals; 429 and timeouts are explicit outcomes, not successes. Memory sampled, not true peak."
+    },
+    "metrics_prompt_free": true,
+    "adaptive_dispatch": {
+      "dispatch_serial": 8,
+      "dispatch_parallel": 73
+    }
+  },
+  "bench_sha256": "f6ad21dc2b741a55569edce1a2fb29c3b226353ad300d1e8cb4df27c84fb12f7",
+  "note": "Same local two-slot model. Two paired policy trials; three paired duplicate-burst trials. Persistent cache disabled for coalescing experiment. No general superiority claim."
+}

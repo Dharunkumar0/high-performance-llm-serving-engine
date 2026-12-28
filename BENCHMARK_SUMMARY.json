@@ -1,0 +1,117 @@
+{
+  "available": true,
+  "note": "Measured two synthetic mixed workloads (8 and 12 requests, each condition repeated 3 times). Median of per-trial statistics. Model and two-slot backend unchanged. Cache repetitions identical; tokenization excluded from these timings. Results vary with workload; no production-scale or universal speed claim.",
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+  "gpu_memory_snapshot": "1316 MiB, 4096 MiB",
+  "raw_sha256": "ab04942cdd828afcfd4506c33e87e7a7493fd9b8c63936475378eb44fee446a5",
+  "rows": [
+    {
+      "label": "Direct inference (8 requests)",
+      "wall_s": 3.936999999998079,
+      "p95_latency_s": 3.936999999998079,
+      "p50_latency_s": 2.3589999999967404,
+      "p95_ttft_s": 3.7180000000007567,
+      "delivered_tokens_per_s": 89.40817881640126,
+      "generated_tokens_per_s": 89.40817881640126,
+      "success": 24,
+      "requests": 24
+    },
+    {
+      "label": "FIFO / 1 active",
+      "wall_s": 6.7810000000026776,
+      "p95_latency_s": 6.76600000000326,
+      "p50_latency_s": 4.01600000000326,
+      "p95_ttft_s": 6.578000000001339,
+      "delivered_tokens_per_s": 51.909747824784105,
+      "generated_tokens_per_s": 51.909747824784105,
+      "success": 24,
+      "requests": 24
+    },
+    {
+      "label": "Shortest / 1 active",
+      "wall_s": 6.75,
+      "p95_latency_s": 6.75,
+      "p50_latency_s": 4.0,
+      "p95_ttft_s": 6.5,
+      "delivered_tokens_per_s": 52.148148148148145,
+      "generated_tokens_per_s": 52.148148148148145,
+      "success": 24,
+      "requests": 24
+    },
+    {
+      "label": "Shortest / 2 active",
+      "wall_s": 4.436999999998079,
+      "p95_latency_s": 4.436999999998079,
+      "p50_latency_s": 1.139999999999418,
+      "p95_ttft_s": 2.389999999999418,
+      "delivered_tokens_per_s": 79.33288257835302,
+      "generated_tokens_per_s": 79.33288257835302,
+      "success": 24,
+      "requests": 24
+    },
+    {
+      "label": "Exact repeat / cache off",
+      "wall_s": 4.938000000001921,
+      "p95_latency_s": 0.7659999999959837,
+      "p50_latency_s": 0.5930000000007567,
+      "p95_ttft_s": 0.06300000000192085,
+      "delivered_tokens_per_s": 51.84285135680446,
+      "generated_tokens_per_s": 51.84285135680446,
+      "success": 24,
+      "requests": 24
+    },
+    {
+      "label": "Exact repeat / cache on",
+      "wall_s": 0.5630000000019209,
+      "p95_latency_s": 0.5630000000019209,
+      "p50_latency_s": 0.0,
+      "p95_ttft_s": 0.031000000002677552,
+      "delivered_tokens_per_s": 454.70692717429233,
+      "generated_tokens_per_s": 56.83836589678654,
+      "success": 24,
+      "requests": 24
+    },
+    {
+      "label": "12-request direct",
+      "wall_s": 5.76600000000326,
+      "p95_latency_s": 5.75,
+      "p50_latency_s": 3.3430000000007567,
+      "p95_ttft_s": 5.546999999998661,
+      "short_requests_p50_latency_s": 3.117000000002008,
+      "delivered_tokens_per_s": 89.31668400966161,
+      "generated_tokens_per_s": 89.31668400966161,
+      "success": 36,
+      "requests": 36
+    },
+    {
+      "label": "12-request FIFO / 2 active",
+      "wall_s": 5.671999999998661,
+      "p95_latency_s": 5.671999999998661,
+      "p50_latency_s": 3.311999999998079,
+      "p95_ttft_s": 5.453000000001339,
+      "short_requests_p50_latency_s": 3.0469999999986612,
+      "delivered_tokens_per_s": 90.79689703810324,
+      "generated_tokens_per_s": 90.79689703810324,
+      "success": 36,
+      "requests": 36
+    },
+    {
+      "label": "12-request shortest / 2 active",
+      "wall_s": 6.171999999998661,
+      "p95_latency_s": 6.171999999998661,
+      "p50_latency_s": 1.9680000000007567,
+      "p95_ttft_s": 4.85899999999674,
+      "short_requests_p50_latency_s": 1.1479999999974098,
+      "delivered_tokens_per_s": 83.44134802334928,
+      "generated_tokens_per_s": 83.44134802334928,
+      "success": 36,
+      "requests": 36
+    }
+  ],
+  "exact_repeat_outputs_matched": [
+    true,
+    true,
+    true
+  ],
+  "second_workload_sha256": "e7e5bc345485a7f01197762ef627eaf98d8ac7ab7b386b23c4a63ddceb29a1b9"
+}

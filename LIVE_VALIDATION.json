@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "streaming": true,
+  "cached_response_exact_match": true,
+  "context_rejected": true,
+  "burst_requests": 20,
+  "burst_http_status": {
+    "200": 6,
+    "429": 14
+  },
+  "timeout": true,
+  "post_timeout_recovery": true,
+  "gpu": {
+    "used_mib": 1307,
+    "total_mib": 4096,
+    "util_pct": 53,
+    "sampled_at": 1798437118.0271428
+  },
+  "counts": {
+    "accepted": 10,
+    "ok": 9,
+    "cache_hit": 1,
+    "rejected": 14,
+    "timeout": 1
+  },
+  "no_prompt_in_metrics": true
+}

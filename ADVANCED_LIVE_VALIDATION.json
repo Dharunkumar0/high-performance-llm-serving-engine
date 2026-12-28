@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "dedup_clients": 4,
+  "dedup_backend_calls": 1,
+  "dedup_exact_match": true,
+  "idle_exit_recovery": true,
+  "active_stream_fault": "Simulated only; previous real active-fault run interrupted by laptop restart.",
+  "automatic_restarts": 1,
+  "recovery_elapsed_s": 5.343999999999937,
+  "post_crash_request": "ok",
+  "stress": {
+    "offered_requests": 80,
+    "offered_rate_per_s": 4,
+    "wall_s": 22.156000000000063,
+    "statuses": {
+      "ok": 80
+    },
+    "successful_per_s": 3.610760064993671,
+    "successful_p95_http_s": 2.6399999999999864,
+    "max_sampled_vram_mib": 1322,
+    "max_sampled_queue": 4,
+    "post_load_request": "ok",
+    "note": "Actual loopback HTTP, fixed arrivals; 429 and timeouts are explicit outcomes, not successes. Memory sampled, not true peak."
+  },
+  "metrics_prompt_free": true,
+  "adaptive_dispatch": {
+    "dispatch_serial": 8,
+    "dispatch_parallel": 73
+  }
+}
